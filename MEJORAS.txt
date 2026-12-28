@@ -1,0 +1,31 @@
+MEJORAS PENDIENTES
+==================
+
+Este archivo registra mejoras posibles para evolucionar el cliente en la
+entrega final. No son bloqueantes para la Pre-entrega 1.
+
+CALIDAD Y PRUEBAS
+-----------------
+
+1. Agregar pruebas unitarias del cliente Anthropic, incluyendo streaming y
+   manejo controlado de errores.
+2. Agregar pruebas de integración opcionales contra los proveedores. Deben
+   activarse explícitamente y usar claves locales; no deben requerir secretos
+   para ejecutar la suite normal.
+3. Configurar un linter y formatter (por ejemplo, Ruff) y ejecutar sus checks.
+4. Completar el ejemplo de uso del README con una función async y
+   asyncio.run(), para que pueda copiarse a un script normal.
+5. Si el alcance futuro lo necesita, definir y probar una política explícita
+   de timeout y reintentos para errores temporales.
+
+ORGANIZACION DE CAMBIOS Y VERSIONADO
+------------------------------------
+
+1. Cada commit debe ser autocontenido, pertenecer a un solo modulo/clase y
+   poder aplicarse o revertirse sin mezclar cambios de otros modulos.
+2. El versionado del curso se organiza por modulos/clases: al cerrar cada uno,
+   crear un tag Git identificable (por ejemplo, modulo-01, modulo-02). Esto
+   permite volver a una version anterior o continuar desde cualquier modulo.
+3. No mezclar en un mismo commit mejoras de modulos distintos. Si un cambio
+   necesita tocar varios modulos, separar los commits por modulo siempre que
+   mantengan coherencia y puedan probarse individualmente.
